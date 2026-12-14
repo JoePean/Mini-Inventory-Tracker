@@ -1,0 +1,23 @@
+body {
+    background: #f7f5fa;
+}
+
+main {
+    max-width: 1100px;
+}
+
+.card, .table {
+    background: #fff;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.page-heading {
+    margin-bottom: 1.25rem;
+}
